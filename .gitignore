@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+__pycache__/
+.venv/
+venv/
+env/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Core dumps
+core
+core.*
+
+# Large model files
+# (Hapus baris-baris di bawah ini jika Anda ingin mem-backup file model)
+# (Remove the lines below if you want to backup model files)
+*.bin
+*.pt
+*.onnx
+*.safetensors
+*.gguf
+*.ggml
+
+# Build artifacts
+*.o
+*.so
+*.dylib
+dist/
+build/
